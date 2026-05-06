@@ -1,0 +1,5 @@
+What is Java? 
+Java is an onject oriented Programming language.
+
+What is JVM? 
+JVM stands for Java Virtual Machine. 
